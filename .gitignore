@@ -86,3 +86,20 @@ backend/.env.*
 !backend/.env.example
 __pycache__/
 *.pyc
+# Python 環境及暫存檔
+venv/
+.venv/
+site-packages/
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db
+.cache/
+venv/
+.venv/
+site-packages/
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db
+.cache/
